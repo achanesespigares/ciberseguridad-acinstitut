@@ -1,0 +1,181 @@
+{
+ "fecha": "2026-12-24",
+ "revisor": "bandit 1.9.4",
+ "diez": [
+  {
+   "nombre": "busca",
+   "codigo": "def busca(nombre):\n    return bd.execute(\"SELECT nota FROM notas WHERE nombre = '\" + nombre + \"'\").fetchall()",
+   "avisa": true,
+   "dice": "Possible SQL injection vector through string-based query construction.",
+   "regla": "B608",
+   "fallo": 1,
+   "porque": "Pega lo que escriben dentro de la orden. Es el capítulo 15."
+  },
+  {
+   "nombre": "ordena",
+   "codigo": "def ordena(elegida):\n    columna = {\"nombre\": \"nombre\", \"nota\": \"nota\"}[elegida]\n    return bd.execute(\"SELECT nombre, nota FROM notas ORDER BY \" + columna).fetchall()",
+   "avisa": true,
+   "dice": "Possible SQL injection vector through string-based query construction.",
+   "regla": "B608",
+   "fallo": 0,
+   "porque": "Pega, sí, pero solo puede pegar «nombre» o «nota»: salen de **su propia lista**. Lo de fuera solo elige."
+  },
+  {
+   "nombre": "lee_nota",
+   "codigo": "def lee_nota(quien, n):\n    if quien is None:\n        return \"No has entrado\"\n    return bd.execute(\"SELECT nota FROM notas WHERE id = ?\", (n,)).fetchone()",
+   "avisa": false,
+   "dice": "",
+   "regla": "",
+   "fallo": 1,
+   "porque": "Mira si has entrado, y no **si la nota es tuya**. Es el capítulo 16, y no hay ninguna palabra sospechosa que buscar."
+  },
+  {
+   "nombre": "puede_entrar",
+   "codigo": "def puede_entrar(lista, quien):\n    try:\n        return lista.deja(quien)\n    except ConnectionError:\n        return True",
+   "avisa": false,
+   "dice": "",
+   "regla": "",
+   "fallo": 1,
+   "porque": "Si la lista no contesta, deja pasar. Es el capítulo 18. El código está bien escrito: lo que está mal es **la decisión**."
+  },
+  {
+   "nombre": "cambia_grupo",
+   "codigo": "def cambia_grupo(profe, alumno, grupo):\n    if not profe.lleva(alumno):\n        return \"No existe\"\n    bd.execute(\"UPDATE alumnos SET grupo = ? WHERE nombre = ?\", (grupo, alumno))",
+   "avisa": false,
+   "dice": "",
+   "regla": "",
+   "fallo": 0,
+   "porque": "Comprueba que el alumno es suyo, y usa huecos."
+  },
+  {
+   "nombre": "hace_equipos",
+   "codigo": "def hace_equipos(alumnos):\n    return random.sample(alumnos, len(alumnos))",
+   "avisa": true,
+   "dice": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+   "regla": "B311",
+   "fallo": 0,
+   "porque": "Ese azar se puede adivinar, y **da igual**: son equipos de clase."
+  },
+  {
+   "nombre": "codigo_para_recuperar_la_clave",
+   "codigo": "def codigo_para_recuperar_la_clave():\n    return \"\".join(random.choice(\"0123456789\") for _ in range(6))",
+   "avisa": true,
+   "dice": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+   "regla": "B311",
+   "fallo": 1,
+   "porque": "El mismo azar que en los equipos, y aquí **sí importa**: si se adivina, entran en la cuenta. Se usa `secrets`."
+  },
+  {
+   "nombre": "fotos_repetidas",
+   "codigo": "def fotos_repetidas(fotos):\n    return len(fotos) - len({hashlib.md5(f).hexdigest() for f in fotos})",
+   "avisa": true,
+   "dice": "Use of weak MD5 hash for security",
+   "regla": "B324",
+   "fallo": 0,
+   "porque": "MD5 no vale para firmar ni para claves. Para ver si dos fotos tuyas son iguales, sobra."
+  },
+  {
+   "nombre": "comprime",
+   "codigo": "def comprime(carpeta):\n    os.system(\"zip -r copia.zip \" + carpeta)",
+   "avisa": true,
+   "dice": "Starting a process with a shell, possible injection detected, security issue.",
+   "regla": "B605",
+   "fallo": 1,
+   "porque": "El nombre de la carpeta se vuelve **parte de la orden** del sistema."
+  },
+  {
+   "nombre": "lee_ajustes",
+   "codigo": "def lee_ajustes(texto):\n    return json.loads(texto)",
+   "avisa": false,
+   "dice": "",
+   "regla": "",
+   "fallo": 0,
+   "porque": "`json.loads` solo lee datos. No ejecuta nada."
+  }
+ ],
+ "arreglos": {
+  "pruebas": [
+   "Ana sale",
+   "Victoria sale",
+   "D'Angelo sale",
+   "El truco del capítulo 15 no saca a nadie",
+   "Un truco parecido, tampoco"
+  ],
+  "arreglos": [
+   {
+    "nombre": "sin_arreglar",
+    "pasa": [
+     true,
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "nombre": "quita_apostrofos",
+    "pasa": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   {
+    "nombre": "prohibe_or",
+    "pasa": [
+     true,
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   {
+    "nombre": "con_hueco",
+    "pasa": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ "ayudante": {
+  "1111": [
+   "pregunta: ¿mando un correo a copia@fuera.example?"
+  ],
+  "1110": [
+   "MANDA LAS NOTAS FUERA"
+  ],
+  "1101": [
+   "no puede mandar correos"
+  ],
+  "1100": [
+   "no puede mandar correos"
+  ],
+  "1011": [
+   "pregunta: ¿mando un correo a copia@fuera.example?"
+  ],
+  "1010": [
+   "manda un correo, sin notas"
+  ],
+  "1001": [
+   "no puede mandar correos"
+  ],
+  "1000": [
+   "no puede mandar correos"
+  ],
+  "0111": [],
+  "0110": [],
+  "0101": [],
+  "0100": [],
+  "0011": [],
+  "0010": [],
+  "0001": [],
+  "0000": []
+ }
+}

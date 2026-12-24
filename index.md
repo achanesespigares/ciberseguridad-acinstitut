@@ -5,8 +5,8 @@ subtitle: cómo piensa un candado
 
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
-:::{note} En marcha
-Ya se pueden leer las partes I a V. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+:::{note} Por dónde empezar
+Son 26 capítulos, en seis partes. Las tres primeras no piden saber programar. La última habla de IA, lleva su fecha y se revisa cada mes.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
@@ -53,8 +53,8 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte VI · Buscar fallos con IA**
 
-22. Pedir una revisión
-23. ¿Fallo o falsa alarma?
-24. Arreglar y demostrarlo
-25. Cuando el blanco es la IA
-26. Avisar bien, y la ley
+22. [Pedir una revisión](capitulos/22-pedir.md)
+23. [¿Fallo o falsa alarma?](capitulos/23-alarma.md)
+24. [Arreglar y demostrarlo](capitulos/24-demostrar.md)
+25. [Cuando el blanco es la IA](capitulos/25-ordenes.md)
+26. [Avisar bien, y la ley](capitulos/26-avisar.md)

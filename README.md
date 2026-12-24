@@ -1,6 +1,6 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
-Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I a V (capítulos 1 a 21). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
+Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. Seis partes y 26 capítulos. La parte VI (22 a 26) caduca: lleva su fecha y se revisa cada mes. Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
 capitulos/                un fichero por capítulo
@@ -46,6 +46,13 @@ widgets/plazo.mjs         las 72 horas, con el centro abierto y cerrado
 widgets/plan.mjs          un plan de ocho líneas contra seis días malos
 programas/20-revisa.py    lee una web propia y cuenta lo que enseña sin querer (solo mira; hace falta Pillow)
 herramientas/propia.py    monta una web inventada en este ordenador, con descuidos y sin ellos, y la revisa (datos/propia.json)
+widgets/carta.mjs         una carta que se monta por trozos (los trozos van en el capítulo)
+widgets/avisos.mjs        diez funciones, un revisor automático y tú
+widgets/cuarenta.mjs      los 45 avisos que recibió curl en noviembre de 2026
+widgets/cedazo.mjs        mil funciones: cuántos avisos son de verdad
+widgets/parches.mjs       cuatro arreglos y cinco pruebas
+widgets/ayudante.mjs      un ayudante que pica siempre, y lo que le dejas hacer
+herramientas/juicio.py    ejecuta lo de la parte VI: bandit, las pruebas y el ayudante (datos/juicio.json; hace falta bandit)
 herramientas/{choques,guardar,cifrar,publico,firmar}.py   las pruebas de los capítulos 6 a 10; cada una escribe su archivo en datos/
 herramientas/cerrojos.py  los cuatro cerrojos, con firma y código de verdad, sin red (datos/cerrojos.json)
 herramientas/copias.py    la semana, con carpetas de verdad (datos/copias.json)
