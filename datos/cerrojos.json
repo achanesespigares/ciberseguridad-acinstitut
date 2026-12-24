@@ -1,0 +1,147 @@
+{
+ "clave": {
+  "nombre": "Solo la contraseña",
+  "entra": true,
+  "pasos": [
+   {
+    "de": 0,
+    "a": 1,
+    "texto": "Ana escribe su clave",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa la copia y la usa",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 2,
+    "a": 1,
+    "texto": "El banco le abre",
+    "dato": ""
+   }
+  ]
+ },
+ "sms": {
+  "nombre": "Código por SMS",
+  "entra": true,
+  "pasos": [
+   {
+    "de": 0,
+    "a": 1,
+    "texto": "Ana escribe su clave",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa la usa",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 2,
+    "a": 0,
+    "texto": "El banco manda un SMS a Ana",
+    "dato": "483920"
+   },
+   {
+    "de": 0,
+    "a": 1,
+    "texto": "Ana escribe el código",
+    "dato": "483920"
+   },
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa lo copia enseguida",
+    "dato": "483920"
+   },
+   {
+    "de": 2,
+    "a": 1,
+    "texto": "El banco le abre",
+    "dato": ""
+   }
+  ]
+ },
+ "app": {
+  "nombre": "Código de una app",
+  "entra": true,
+  "pasos": [
+   {
+    "de": 0,
+    "a": 1,
+    "texto": "Ana escribe su clave",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa la usa",
+    "dato": "trofeo relevo regalo cancha yeso estela celda"
+   },
+   {
+    "de": 0,
+    "a": 1,
+    "texto": "Ana mira la app y escribe el código",
+    "dato": "166044"
+   },
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa lo copia antes de 30 segundos",
+    "dato": "166044"
+   },
+   {
+    "de": 2,
+    "a": 1,
+    "texto": "El banco le abre",
+    "dato": ""
+   }
+  ]
+ },
+ "passkey": {
+  "nombre": "Passkey",
+  "entra": false,
+  "pasos": [
+   {
+    "de": 1,
+    "a": 2,
+    "texto": "La web falsa pide entrar como Ana",
+    "dato": ""
+   },
+   {
+    "de": 2,
+    "a": 1,
+    "texto": "El banco manda un reto para firmar",
+    "dato": "dc71f0cc93a8"
+   },
+   {
+    "de": 1,
+    "a": 0,
+    "texto": "La web falsa se lo pasa a Ana",
+    "dato": "dc71f0cc93a8"
+   },
+   {
+    "de": 0,
+    "a": 0,
+    "texto": "El navegador busca una passkey de esa web",
+    "dato": "banco-avisos.example: no hay ninguna"
+   }
+  ]
+ },
+ "firma": {
+  "buena": {
+   "reto": "dc71f0cc93a8",
+   "web": "banco.example"
+  },
+  "firma": "804859b8d8be9bdd22598d9e73f6e0aaef796f7b2338ab282d7814ba6c32e6a252c871bbf1d24cbe807eb43036316b79ecefaedda52b460e32f85da582278e0a",
+  "resultado": "entra",
+  "forzada": {
+   "reto": "dc71f0cc93a8",
+   "web": "banco-avisos.example"
+  },
+  "resultado_forzada": "la firma dice otra web: banco-avisos.example"
+ }
+}

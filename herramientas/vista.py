@@ -7,7 +7,7 @@ import json, pathlib, re, shutil, html
 from markdown_it import MarkdownIt
 RAIZ = pathlib.Path(__file__).resolve().parent.parent; SAL = RAIZ / "vista"
 md = MarkdownIt("commonmark", {"html": True}).enable(["table"])
-PARTES = [("", ["index"]), ("Protege lo tuyo", ["02-contrasena"])]
+PARTES = [("", ["index", "00-como-leer"]), ("Protege lo tuyo", ["01-proteger", "02-contrasena", "03-cerrojo", "04-mensaje", "05-copias"])]
 idc = lambda f: "inicio" if f == "index" else "c-" + f
 def formulas(h):
     """Las fórmulas sencillas del capítulo ($10^3$, $\\log_2 N$…) en HTML, sin tocar lo que va en código."""
@@ -56,7 +56,7 @@ for parte, fs in PARTES:
         h = re.sub(r'href="(?:capitulos/)?(\d\d-[\w-]+)\.md"', r'href="#c-\1"', h)
         h = h.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
         caps.append((idc(f), d["title"], f'<h1>{html.escape(d["title"])}</h1><p class="sub">{html.escape(d["subtitle"])}</p>{h}'))
-        n = "" if f == "index" else f"<i>{int(f[:2])}</i>"
+        n = "" if f[:2] in ("in", "00") else f"<i>{int(f[:2])}</i>"
         nav.append(f'<a href="#{idc(f)}">{n}{"Portada" if f == "index" else html.escape(d["title"])}</a>')
 arts = []
 for k, (i, t, h) in enumerate(caps):
@@ -68,8 +68,8 @@ SAL.mkdir(exist_ok=True)
 for c in ("widgets", "datos"): shutil.copytree(RAIZ / c, SAL / c, dirs_exist_ok=True)
 (SAL / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ciberseguridad · capítulo piloto</title>
-<meta name="claude:search" content="Capítulo piloto del libro de Ciberseguridad en español: lo que aguanta una contraseña. La cola de quien intenta adivinarla, dónde puede probar, frases elegidas con dados y el riesgo de repetir clave, con modo predicción, ejercicios y solucionario.">
+<title>Ciberseguridad · parte I</title>
+<meta name="claude:search" content="Parte I del libro de Ciberseguridad en español: qué proteges, contraseñas, segundo cerrojo y passkeys, mensajes falsos y copias. La cola de quien intenta adivinarla, dónde puede probar, frases elegidas con dados y el riesgo de repetir clave, con modo predicción, ejercicios y solucionario.">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Arimo:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
 :root{{color-scheme:light dark;--bg:light-dark(#fff,#161214);--ink:light-dark(#111,#f1ecee);--mut:light-dark(#555,#b9b0b4);--ac:light-dark(#7A1F36,#e79aad);--sua:light-dark(#F6F0EE,#2a2024);--lin:light-dark(#d4d4d4,#443a3e);--cod:light-dark(#f4f4f4,#211b1e)}}
@@ -96,11 +96,11 @@ li{{margin:.35em 0}}footer{{display:flex;justify-content:space-between;gap:20px;
 @media(max-width:860px){{main{{display:block}}header button{{display:block}}.pil{{display:none}}header strong{{margin-right:auto;font-size:14px;white-space:nowrap}}header{{padding:10px 12px;gap:8px}}header button{{padding:0 12px;font-size:14px}}header svg{{height:21px}}nav{{display:none;position:static;max-height:none}}nav.on{{display:block}}nav a{{padding:11px 8px}}}}
 @media (prefers-reduced-motion:reduce){{*{{transition:none!important;animation:none!important}}}}
 </style></head><body>
-<header>{logo}<strong>Ciberseguridad</strong><span class="pil">Capítulo piloto</span><button>Capítulos</button></header>
+<header>{logo}<strong>Ciberseguridad</strong><span class="pil">Parte I</span><button>Capítulos</button></header>
 <main><nav aria-label="Capítulos">{"".join(nav)}</nav><div>{"".join(arts)}</div></main>
 <script type="module">
-import cola from "./widgets/cola.mjs"; import dados from "./widgets/dados.mjs"; import fuga from "./widgets/fuga.mjs"; import rutas from "./widgets/rutas.mjs"; import hilo from "./widgets/hilo.mjs";
-const W = {{ cola, dados, fuga, rutas, hilo }};
+import mapa from "./widgets/mapa.mjs"; import elige from "./widgets/elige.mjs"; import codigo from "./widgets/codigo.mjs"; import puente from "./widgets/puente.mjs"; import direccion from "./widgets/direccion.mjs"; import dias from "./widgets/dias.mjs"; import copias from "./widgets/copias.mjs"; import cola from "./widgets/cola.mjs"; import dados from "./widgets/dados.mjs"; import fuga from "./widgets/fuga.mjs"; import rutas from "./widgets/rutas.mjs"; import hilo from "./widgets/hilo.mjs";
+const W = {{ mapa, elige, codigo, puente, direccion, dias, copias, cola, dados, fuga, rutas, hilo }};
 const N = document.querySelector("nav"), B = document.querySelector("header button");
 function ve() {{
   const id = decodeURIComponent(location.hash.slice(1)) || "inicio", a = document.getElementById(id) || document.getElementById("inicio");

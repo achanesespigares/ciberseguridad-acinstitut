@@ -187,6 +187,8 @@ Un día te llega un mensaje del banco, con su logo y sus colores. Te pide que en
 
 No la han adivinado: **se la has dado**. ¿Qué te protege entonces?
 
+Dos cosas: una cerradura que [no se deje engañar](03-cerrojo.md), y saber [leer ese mensaje](04-mensaje.md).
+
 ## Ejercicios
 
 1. **La maleta.** Un candado tiene cuatro ruedas, y alguien prueba una combinación por segundo. ¿Cuánto tarda, como mucho? ¿Y si sabe que es un día y un mes?

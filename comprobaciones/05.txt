@@ -1,0 +1,7 @@
+ordenador y nube: Borras algo sin querer / Te secuestran los archivos
+  + disco que desenchufas: aguanta los cinco
+  + disco siempre enchufado: Te secuestran los archivos
+  + disco en otra casa: aguanta los cinco
+ej. 2: ordenador, enchufado y otro que se desenchufa: Un robo o un incendio
+ej. 4: solo disco en otra casa: aguanta los cinco
+500 GB a 100 Mb/s: 11.1 h · p²: 0.0025 · p³: 0.000125 = 1 de 8000 · robo / los dos: 4

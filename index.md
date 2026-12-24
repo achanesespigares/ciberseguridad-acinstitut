@@ -5,8 +5,10 @@ subtitle: cómo piensa un candado
 
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
-:::{note} Capítulo piloto
-De momento hay un capítulo, el 2, para decidir el formato. Serán 26, en seis partes. Las tres primeras no piden saber programar.
+:::{note} En marcha
+Ya se puede leer la parte I entera. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+
+Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
 
 :::{tip} Solo para defender
@@ -15,11 +17,11 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte I · Protege lo tuyo**
 
-1. Qué proteges, y de quién
+1. [Qué proteges, y de quién](capitulos/01-proteger.md)
 2. [Lo que aguanta una contraseña](capitulos/02-contrasena.md)
-3. El segundo cerrojo y las passkeys
-4. Leer un mensaje falso
-5. Copias que sobreviven
+3. [El segundo cerrojo y las passkeys](capitulos/03-cerrojo.md)
+4. [Leer un mensaje falso](capitulos/04-mensaje.md)
+5. [Copias que sobreviven](capitulos/05-copias.md)
 
 **Parte II · Guardar un secreto**
 

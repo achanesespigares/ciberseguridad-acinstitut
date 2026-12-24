@@ -1,0 +1,14 @@
+sin segundo cerrojo movil 5 movil > correo+nube+redes > tienda
+sin segundo cerrojo gestor 6 gestor > correo+banco+tienda+redes+nube
+sin segundo cerrojo correo 4 correo > nube+tienda+redes
+sin segundo cerrojo nube 1 nube
+sin segundo cerrojo tienda 1 tienda
+sin segundo cerrojo redes 1 redes
+sin segundo cerrojo banco 1 banco
+con segundo cerrojo movil 5 movil > correo+nube+redes > tienda
+con segundo cerrojo gestor 5 gestor > banco+tienda+redes+nube
+con segundo cerrojo correo 0 
+con segundo cerrojo nube 1 nube
+con segundo cerrojo tienda 1 tienda
+con segundo cerrojo redes 1 redes
+con segundo cerrojo banco 1 banco

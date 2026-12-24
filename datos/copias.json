@@ -1,0 +1,170 @@
+[
+ {
+  "dia": "Lunes",
+  "nota": "Empieza la semana con tres archivos.",
+  "mia": [
+   "boda",
+   "tesis",
+   "viaje"
+  ],
+  "espejo": [
+   "boda",
+   "tesis",
+   "viaje"
+  ],
+  "fechas": {
+   "Lunes": [
+    "boda",
+    "tesis",
+    "viaje"
+   ]
+  }
+ },
+ {
+  "dia": "Martes",
+  "nota": "Añades unos apuntes.",
+  "mia": [
+   "apuntes",
+   "boda",
+   "tesis",
+   "viaje"
+  ],
+  "espejo": [
+   "apuntes",
+   "boda",
+   "tesis",
+   "viaje"
+  ],
+  "fechas": {
+   "Lunes": [
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Martes": [
+    "apuntes",
+    "boda",
+    "tesis",
+    "viaje"
+   ]
+  }
+ },
+ {
+  "dia": "Miércoles",
+  "nota": "Borras el viaje sin querer. No te das cuenta.",
+  "mia": [
+   "apuntes",
+   "boda",
+   "tesis"
+  ],
+  "espejo": [
+   "apuntes",
+   "boda",
+   "tesis"
+  ],
+  "fechas": {
+   "Lunes": [
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Martes": [
+    "apuntes",
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Miércoles": [
+    "apuntes",
+    "boda",
+    "tesis"
+   ]
+  }
+ },
+ {
+  "dia": "Jueves",
+  "nota": "Guardas una factura.",
+  "mia": [
+   "apuntes",
+   "boda",
+   "factura",
+   "tesis"
+  ],
+  "espejo": [
+   "apuntes",
+   "boda",
+   "factura",
+   "tesis"
+  ],
+  "fechas": {
+   "Lunes": [
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Martes": [
+    "apuntes",
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Miércoles": [
+    "apuntes",
+    "boda",
+    "tesis"
+   ],
+   "Jueves": [
+    "apuntes",
+    "boda",
+    "factura",
+    "tesis"
+   ]
+  }
+ },
+ {
+  "dia": "Viernes",
+  "nota": "Buscas el viaje. No está.",
+  "mia": [
+   "apuntes",
+   "boda",
+   "factura",
+   "tesis"
+  ],
+  "espejo": [
+   "apuntes",
+   "boda",
+   "factura",
+   "tesis"
+  ],
+  "fechas": {
+   "Lunes": [
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Martes": [
+    "apuntes",
+    "boda",
+    "tesis",
+    "viaje"
+   ],
+   "Miércoles": [
+    "apuntes",
+    "boda",
+    "tesis"
+   ],
+   "Jueves": [
+    "apuntes",
+    "boda",
+    "factura",
+    "tesis"
+   ],
+   "Viernes": [
+    "apuntes",
+    "boda",
+    "factura",
+    "tesis"
+   ]
+  }
+ }
+]
