@@ -1,6 +1,6 @@
 ---
 title: "Un candado público"
-subtitle: ¿Y si no podemos vernos para darnos la llave?
+subtitle: ¿Y si nunca hemos podido vernos?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs

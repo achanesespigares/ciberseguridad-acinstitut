@@ -6,7 +6,7 @@ subtitle: cómo piensa un candado
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
 :::{note} En marcha
-Ya se pueden leer las partes I y II. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+Ya se pueden leer las partes I, II y III. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
@@ -33,10 +33,10 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte III · El viaje por la red**
 
-11. Qué pasa al abrir una web
-12. El candado del navegador
-13. Wifi, router y VPN
-14. Las puertas de tu ordenador (A fondo)
+11. [Qué pasa al abrir una web](capitulos/11-abrir.md)
+12. [El candado del navegador](capitulos/12-https.md)
+13. [Wifi, router y VPN](capitulos/13-wifi.md)
+14. [Las puertas de tu ordenador](capitulos/14-puertas.md) (A fondo)
 
 **Parte IV · Programar sin agujeros**
 

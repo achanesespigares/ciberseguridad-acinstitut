@@ -1,0 +1,9 @@
+bien listín: 32 y 48 bytes, 300 segundos
+bien primer mensaje de TLS: 1.521 bytes
+bien cuatro mensajes de saludo y dos de datos
+bien con http se ve todo; con https, solo la web
+bien el dibujo de quién ve qué dice lo mismo que el cable
+bien solo un certificado vale
+bien los doce trozos llegan una vez, y el 5 el último
+bien desde dentro se abren tres puertas; desde fuera, una
+bien casos de 13-wifi

@@ -1,6 +1,6 @@
 ---
 title: "Firmar"
-subtitle: ¿Quién ha escrito esto, y nadie lo ha tocado?
+subtitle: ¿Cómo pruebo que lo he escrito yo?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs

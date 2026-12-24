@@ -1,6 +1,6 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
-Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I y II (capítulos 1 a 10). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
+Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I, II y III (capítulos 1 a 14). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
 capitulos/                un fichero por capítulo
@@ -22,6 +22,13 @@ widgets/bloques.mjs       el mismo dibujo con AES-ECB, CTR y GCM
 widgets/acuerdo.mjs       un número acordado a la vista de todos (Diffie-Hellman)
 widgets/candado.mjs       un candado público (RSA) con primos de juguete
 widgets/firma.mjs         un documento firmado y cinco intentos (Ed25519)
+widgets/viaje.mjs         abrir una web en siete pasos
+widgets/trozos.mjs        una foto cortada en trozos que viajan por su cuenta
+widgets/cable.mjs         lo que se lee en el cable con http y con https
+widgets/cadena.mjs        seis certificados, y lo que dice el navegador
+widgets/vecinos.mjs       quién ve qué, con candado y con VPN
+widgets/puertas.mjs       cuatro puertas de un ordenador
+herramientas/red.py       el listín, la web, los certificados y las puertas, todo dentro del mismo ordenador (datos/red.json)
 herramientas/{choques,guardar,cifrar,publico,firmar}.py   las pruebas de los capítulos 6 a 10; cada una escribe su archivo en datos/
 herramientas/cerrojos.py  los cuatro cerrojos, con firma y código de verdad, sin red (datos/cerrojos.json)
 herramientas/copias.py    la semana, con carpetas de verdad (datos/copias.json)

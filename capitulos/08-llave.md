@@ -1,6 +1,6 @@
 ---
 title: "Una llave para dos"
-subtitle: ¿Cómo escribo algo que solo lea quien quiero?
+subtitle: ¿Cómo escribo algo que solo tú leas?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs

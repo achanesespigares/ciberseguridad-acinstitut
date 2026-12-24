@@ -1,6 +1,6 @@
 ---
 title: "La huella de un archivo"
-subtitle: ¿Es el mismo archivo?
+subtitle: ¿Cómo sé que nadie lo ha tocado?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs

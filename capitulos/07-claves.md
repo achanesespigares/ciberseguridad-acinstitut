@@ -1,6 +1,6 @@
 ---
 title: "Guardar claves sin saberlas"
-subtitle: ¿Cómo sabe la web que soy yo?
+subtitle: ¿Qué roban cuando roban una web?
 ---
 
 ```{anywidget} ../widgets/rutas.mjs
