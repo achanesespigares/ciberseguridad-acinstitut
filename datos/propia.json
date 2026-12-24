@@ -1,0 +1,58 @@
+{
+ "antes": [
+  {
+   "que": "comentario",
+   "dice": "La clave de la wifi es la del curso pasado. Cambiarla!"
+  },
+  {
+   "que": "oculto",
+   "dice": "Examen del viernes: ejercicios 3 y 7"
+  },
+  {
+   "que": "de fuera",
+   "dice": "letras.example"
+  },
+  {
+   "que": "de fuera",
+   "dice": "contador.example"
+  },
+  {
+   "que": "foto",
+   "dice": "/fotos/robot.jpg: 41.35, 2.3"
+  },
+  {
+   "que": "documento",
+   "dice": "/documentos/programa.pdf: Title = borrador 3 NO ENVIAR"
+  },
+  {
+   "que": "documento",
+   "dice": "/documentos/programa.pdf: Author = Portátil de Marta"
+  },
+  {
+   "que": "olvidado",
+   "dice": "/documentos/notas-2A-viejo.csv"
+  },
+  {
+   "que": "cartel",
+   "dice": "Content-Security-Policy: de dónde se pueden cargar piezas"
+  },
+  {
+   "que": "cartel",
+   "dice": "X-Content-Type-Options: que no se adivine el tipo de un archivo"
+  },
+  {
+   "que": "cartel",
+   "dice": "Referrer-Policy: qué se cuenta a la web siguiente"
+  },
+  {
+   "que": "servidor",
+   "dice": "TallerWeb/2.1"
+  }
+ ],
+ "despues": [
+  {
+   "que": "documento",
+   "dice": "/documentos/programa.pdf: Title = Programa del taller"
+  }
+ ]
+}

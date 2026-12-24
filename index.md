@@ -6,7 +6,7 @@ subtitle: cómo piensa un candado
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
 :::{note} En marcha
-Ya se pueden leer las partes I a IV. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+Ya se pueden leer las partes I a V. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
@@ -48,8 +48,8 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte V · Proyectos**
 
-20. Revisa tu propia web
-21. Un plan para tu centro
+20. [Revisa tu propia web](capitulos/20-revisa.md)
+21. [Un plan para tu centro](capitulos/21-plan.md)
 
 **Parte VI · Buscar fallos con IA**
 

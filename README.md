@@ -1,6 +1,6 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
-Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I a IV (capítulos 1 a 19). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
+Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I a V (capítulos 1 a 21). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
 capitulos/                un fichero por capítulo
@@ -40,6 +40,12 @@ widgets/eco.mjs           pedir más bytes de los que has mandado
 programas/                los programas de la parte IV, rotos y arreglados, con datos inventados
 herramientas/agujeros.py  ejecuta esos programas y apunta lo que pasa (datos/agujeros.json; con --comprobar, solo compara)
 herramientas/arbol.py     lista de piezas que instala jupyterlab un día concreto (datos/arbol.json)
+widgets/asoma.mjs         lo que se ve en una web, y lo que llega además
+widgets/remite.mjs        quién puede escribir en tu nombre: SPF, DKIM y DMARC
+widgets/plazo.mjs         las 72 horas, con el centro abierto y cerrado
+widgets/plan.mjs          un plan de ocho líneas contra seis días malos
+programas/20-revisa.py    lee una web propia y cuenta lo que enseña sin querer (solo mira; hace falta Pillow)
+herramientas/propia.py    monta una web inventada en este ordenador, con descuidos y sin ellos, y la revisa (datos/propia.json)
 herramientas/{choques,guardar,cifrar,publico,firmar}.py   las pruebas de los capítulos 6 a 10; cada una escribe su archivo en datos/
 herramientas/cerrojos.py  los cuatro cerrojos, con firma y código de verdad, sin red (datos/cerrojos.json)
 herramientas/copias.py    la semana, con carpetas de verdad (datos/copias.json)
