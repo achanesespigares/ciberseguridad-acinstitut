@@ -6,7 +6,7 @@ subtitle: cómo piensa un candado
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
 :::{note} En marcha
-Ya se puede leer la parte I entera. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+Ya se pueden leer las partes I y II. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
@@ -25,11 +25,11 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte II · Guardar un secreto**
 
-6. La huella de un archivo
-7. Guardar claves sin saberlas
-8. Una llave para dos
-9. Un candado público (A fondo)
-10. Firmar
+6. [La huella de un archivo](capitulos/06-huella.md)
+7. [Guardar claves sin saberlas](capitulos/07-claves.md)
+8. [Una llave para dos](capitulos/08-llave.md)
+9. [Un candado público](capitulos/09-candado.md) (A fondo)
+10. [Firmar](capitulos/10-firmar.md)
 
 **Parte III · El viaje por la red**
 

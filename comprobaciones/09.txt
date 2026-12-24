@@ -1,0 +1,9 @@
+23 primo generador 5
+1019 primo generador 2
+1000003 primo generador 2
+90000049 primo generador 7
+acuerdos que fallan: 0
+11 17 {"n":187,"f":160,"e":3,"d":107} mensajes que no vuelven: 0
+23 41 {"n":943,"f":880,"e":3,"d":587} mensajes que no vuelven: 0
+61 53 {"n":3233,"f":3120,"e":7,"d":1783} mensajes que no vuelven: 0
+ej: g=5, p=23, a=6, b=15 → 8 19 2 · 5 y 11: {"n":55,"f":40,"e":3,"d":27} 9 → 14 → 9

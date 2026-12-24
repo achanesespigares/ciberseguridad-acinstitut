@@ -1,0 +1,9 @@
+huellas distintas de las de Node: 0
+06-huella Un 1 por un 9 119
+06-huella Quitar el punto 125
+06-huella No tocar nada 0
+06-huella Un texto largo 128
+2 letras {"n":13,"antes":3,"h":"09"}
+3 letras {"n":89,"antes":79,"h":"aee"}
+4 letras {"n":222,"antes":169,"h":"3a2a"}
+media de cuadros que cambian en 5000 pares: 128.0

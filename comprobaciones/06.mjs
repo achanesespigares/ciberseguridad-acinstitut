@@ -1,0 +1,6 @@
+// Capítulo 6: la SHA-256 del dibujo contra la de Node, y los números del texto.   node comprobaciones/06.mjs
+import { createHash } from "node:crypto"; import { sha256, distintos } from "../widgets/huella.mjs"; import { primera } from "../widgets/choque.mjs"; import { readFileSync } from "node:fs";
+const n = t => createHash("sha256").update(t).digest("hex"); let mal = 0; for (const t of ["", "abc", "ñandú €", "a".repeat(55), "a".repeat(56), "a".repeat(64), "x".repeat(5000)]) if (n(t) !== sha256(t)) mal++; for (let i = 0; i < 2000; i++) { const t = "é" + i + "·".repeat(i % 150); if (n(t) !== sha256(t)) mal++; } console.log("huellas distintas de las de Node:", mal);
+for (const f of ["06-huella", "07-claves"]) for (const b of readFileSync(new URL(`../capitulos/${f}.md`, import.meta.url), "utf8").split("```{anywidget} ../widgets/huella.mjs\n").slice(1)) { const d = JSON.parse(b.split("\n```")[0]); for (const c of d.casos) console.log(f, c[0], distintos(c[2] || d.a, c[1])); }
+for (const l of [2, 3, 4]) console.log(l, "letras", JSON.stringify(primera(l)));
+const N = 5000; let s = 0; for (let i = 0; i < N; i++) s += distintos("texto " + i, "Texto " + i); console.log("media de cuadros que cambian en", N, "pares:", (s / N).toFixed(1));

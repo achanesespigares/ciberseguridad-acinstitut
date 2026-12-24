@@ -1,6 +1,6 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
-Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, la parte I (capítulos 1 a 5). Es un libro para defenderse: nada de lo que hay aquí ataca ni prueba claves contra nada.
+Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I y II (capítulos 1 a 10). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
 capitulos/                un fichero por capítulo
@@ -14,11 +14,19 @@ widgets/direccion.mjs     de quién es una dirección
 widgets/elige.mjs         casos cortos para decidir
 widgets/dias.mjs          una semana con un espejo y con copias por días
 widgets/copias.mjs        qué queda después de cada desastre
+widgets/huella.mjs        la huella SHA-256 de dos textos, cuadro a cuadro
+widgets/choque.mjs        cuándo se repite una huella recortada
+widgets/fichero.mjs       cuatro maneras de guardar claves
+widgets/mezcla.mjs        cerrar y abrir un dibujo sumando una llave
+widgets/bloques.mjs       el mismo dibujo con AES-ECB, CTR y GCM
+widgets/acuerdo.mjs       un número acordado a la vista de todos (Diffie-Hellman)
+widgets/candado.mjs       un candado público (RSA) con primos de juguete
+widgets/firma.mjs         un documento firmado y cinco intentos (Ed25519)
+herramientas/{choques,guardar,cifrar,publico,firmar}.py   las pruebas de los capítulos 6 a 10; cada una escribe su archivo en datos/
 herramientas/cerrojos.py  los cuatro cerrojos, con firma y código de verdad, sin red (datos/cerrojos.json)
 herramientas/copias.py    la semana, con carpetas de verdad (datos/copias.json)
 herramientas/cola.py      cuenta los puestos y mide los ritmos (datos/cola.json); con --comprobar, solo mira si algo ha cambiado
 datos/palabras.json       1.296 palabras corrientes, para cuatro dados
-herramientas/vista.py     una vista previa en una sola página
 comprobaciones/           lo que afirman el texto y los solucionarios, comprobado
 ```
 

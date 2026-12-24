@@ -25,6 +25,13 @@ project:
         - file: capitulos/03-cerrojo.md
         - file: capitulos/04-mensaje.md
         - file: capitulos/05-copias.md
+    - title: Parte II · Guardar un secreto
+      children:
+        - file: capitulos/06-huella.md
+        - file: capitulos/07-claves.md
+        - file: capitulos/08-llave.md
+        - file: capitulos/09-candado.md
+        - file: capitulos/10-firmar.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.
