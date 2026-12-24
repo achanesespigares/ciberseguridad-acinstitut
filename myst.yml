@@ -15,6 +15,7 @@ project:
     - README.md
     - node_modules/**
     - comprobaciones/**
+    - programas/**
   toc:
     - file: index.md
     - file: capitulos/00-como-leer.md
@@ -38,6 +39,13 @@ project:
         - file: capitulos/12-https.md
         - file: capitulos/13-wifi.md
         - file: capitulos/14-puertas.md
+    - title: Parte IV · Programar sin agujeros
+      children:
+        - file: capitulos/15-inyeccion.md
+        - file: capitulos/16-permisos.md
+        - file: capitulos/17-piezas.md
+        - file: capitulos/18-fallar.md
+        - file: capitulos/19-byte.md
 site:
   template: book-theme
   # Vuelta al hub (regla hub ↔ satélites de antonychanes.com), como en los otros libros de la colección.

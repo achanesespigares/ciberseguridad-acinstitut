@@ -6,7 +6,7 @@ subtitle: cómo piensa un candado
 Por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Eso es lo que se ve en este libro.
 
 :::{note} En marcha
-Ya se pueden leer las partes I, II y III. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
+Ya se pueden leer las partes I a IV. Serán 26 capítulos, en seis partes. Las tres primeras no piden saber programar.
 
 Si empiezas de cero: [cómo leer este libro](capitulos/00-como-leer.md).
 :::
@@ -40,11 +40,11 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 
 **Parte IV · Programar sin agujeros**
 
-15. Un texto que se vuelve orden
-16. Quién puede pedir esto
-17. Las piezas de otros
-18. Cuando algo falla
-19. Un byte de más (A fondo)
+15. [Un texto que se vuelve orden](capitulos/15-inyeccion.md)
+16. [Quién puede pedir esto](capitulos/16-permisos.md)
+17. [Las piezas de otros](capitulos/17-piezas.md)
+18. [Cuando algo falla](capitulos/18-fallar.md)
+19. [Un byte de más](capitulos/19-byte.md) (A fondo)
 
 **Parte V · Proyectos**
 

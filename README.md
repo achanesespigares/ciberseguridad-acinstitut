@@ -1,6 +1,6 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
-Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I, II y III (capítulos 1 a 14). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
+Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. De momento, las partes I a IV (capítulos 1 a 19). Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
 capitulos/                un fichero por capítulo
@@ -29,6 +29,17 @@ widgets/cadena.mjs        seis certificados, y lo que dice el navegador
 widgets/vecinos.mjs       quién ve qué, con candado y con VPN
 widgets/puertas.mjs       cuatro puertas de un ordenador
 herramientas/red.py       el listín, la web, los certificados y las puertas, todo dentro del mismo ordenador (datos/red.json)
+widgets/frase.mjs         un nombre dentro de una orden, pegado o en su hueco
+widgets/comentario.mjs    un comentario en una página, pegado o traducido (en un marco aparte y sin permisos)
+widgets/notas.mjs         quién puede leer qué nota, con tres programas
+widgets/arbol.mjs         las piezas que llegan al instalar una
+widgets/pieza.mjs         tres listas de piezas y tres días distintos
+widgets/fallo.mjs         dos puertas, cuando algo falla
+widgets/caja.mjs          un nombre que no cabe en su caja
+widgets/eco.mjs           pedir más bytes de los que has mandado
+programas/                los programas de la parte IV, rotos y arreglados, con datos inventados
+herramientas/agujeros.py  ejecuta esos programas y apunta lo que pasa (datos/agujeros.json; con --comprobar, solo compara)
+herramientas/arbol.py     lista de piezas que instala jupyterlab un día concreto (datos/arbol.json)
 herramientas/{choques,guardar,cifrar,publico,firmar}.py   las pruebas de los capítulos 6 a 10; cada una escribe su archivo en datos/
 herramientas/cerrojos.py  los cuatro cerrojos, con firma y código de verdad, sin red (datos/cerrojos.json)
 herramientas/copias.py    la semana, con carpetas de verdad (datos/copias.json)
