@@ -1,0 +1,11 @@
+maleta: 1000 s = 16.7 min
+variantes: 488884 distintas: 488884 · la fórmula acierta: True
+tramo 1: 130000 · orden: True · signos/disfraz: 494010 · largo del disfraz: 13
+deprisa/despacio: 2397448
+en un año aguantan · web: 4 · deprisa: 1 · despacio: 2
+x7$kQ2pm · deprisa: 4.2 días · despacio: 27668 años · frase, deprisa: 10460 años
+palabras para ganar a 8 signos: 6 · a 10: 7 · 95^10=5.99e+19 1296^6=4.74e+18 1296^7=6.14e+21
+bits: 10.0 52.6 70.5 72.4 · una palabra: 10.3 · 13 al azar: 85.4 · el disfraz: 32.7
+Barcelona1992!: puesto 468269607 · kw7mzq4t, de media: 1.4e+12
+cuatro ruedas: 2.78 h · fechas: 6.1 min · letras para 72,4 bits: 16 15.4
+lista: 1296 1296 · todas en la lista: True

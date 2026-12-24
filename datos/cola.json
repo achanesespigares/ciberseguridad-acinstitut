@@ -1,0 +1,43 @@
+{
+ "tramos": [
+  130000,
+  48888430000
+ ],
+ "usadas": 30000,
+ "palabras": 100000,
+ "variantes": 488884,
+ "tortilla": 14027,
+ "claves": [
+  {
+   "clave": "123456",
+   "puesto": "1",
+   "tramo": 1
+  },
+  {
+   "clave": "tortilla",
+   "puesto": "44027",
+   "tramo": 1
+  },
+  {
+   "clave": "T0rt1ll42026!",
+   "puesto": "6857604129",
+   "tramo": 2
+  },
+  {
+   "clave": "x7$kQ2pm",
+   "puesto": "3387727686501807",
+   "tramo": 3
+  },
+  {
+   "clave": "trofeo relevo regalo cancha yeso estela celda",
+   "puesto": "3070471107232407748608",
+   "tramo": 3
+  }
+ ],
+ "ritmo": {
+  "rapida": 9302099,
+  "lenta": 3.88,
+  "nucleos": 1000,
+  "limite": 100
+ }
+}
