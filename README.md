@@ -1,5 +1,7 @@
 # Mirar y ver · Ciberseguridad · cómo piensa un candado
 
+[![DOI](https://zenodo.org/badge/github/1510546547.svg)](https://doi.org/10.5281/zenodo.25641637)
+
 Libro de Ciberseguridad de la colección «Mirar y ver» (AC Institut): Jupyter Book 2 (motor MyST), dos rutas (base y «A fondo»). Publicado en <https://ciberseguridad.antonychanes.com>. Seis partes y 26 capítulos. La parte VI (22 a 26) caduca: lleva su fecha y se revisa cada mes. Es un libro para defenderse: los programas solo trabajan con datos inventados del propio libro, y ninguno se conecta a nada.
 
 ```
@@ -62,5 +64,13 @@ comprobaciones/           lo que afirman el texto y los solucionarios, comprobad
 ```
 
 Para contar los puestos se usan las listas de [zxcvbn](https://pypi.org/project/zxcvbn/) (MIT) y las frecuencias de [wordfreq](https://pypi.org/project/wordfreq/). Aquí solo se guardan los recuentos, no las listas.
+
+## Cómo citarlo
+
+Chanes Espigares, A. (2026). *Mirar y ver · Ciberseguridad · cómo piensa un candado* (versión 0.1.0). AC Institut. <https://doi.org/10.5281/zenodo.25641638>
+
+Ese DOI lleva siempre a la 0.1.0. Para recomendar el libro en general, usa <https://doi.org/10.5281/zenodo.25641637>, que lleva a la última versión.
+
+## Licencia
 
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es). © Antonio Chanes Espigares · AC Institut.
