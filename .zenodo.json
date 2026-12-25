@@ -1,0 +1,32 @@
+{
+  "title": "Mirar y ver · Ciberseguridad · cómo piensa un candado",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "version": "0.1.0",
+  "language": "spa",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "creators": [
+    {
+      "name": "Chanes Espigares, Antonio"
+    }
+  ],
+  "imprint_publisher": "AC Institut",
+  "description": "<p>Libro de ciberseguridad para defenderse: por dónde pasa un dato, y quién puede leerlo o cambiarlo en cada punto. Las tres primeras partes no piden saber programar. Los fallos se enseñan en programas pequeños hechos para el libro, al lado de su arreglo. Dos rutas (base y a fondo). La parte VI, sobre IA, lleva su fecha: esta versión la guarda como estaba el día de su publicación, y la de la web se sigue revisando.</p><p>Son 26 capítulos. Se lee en <a href=\"https://ciberseguridad.antonychanes.com\">ciberseguridad.antonychanes.com</a>. Esta copia guarda el texto, los visualizadores, los datos y los programas con los que se construye. Forma parte de la colección «Mirar y ver», de AC Institut.</p>",
+  "keywords": [
+    "ciberseguridad",
+    "contraseñas",
+    "criptografía",
+    "privacidad",
+    "inteligencia artificial",
+    "educación",
+    "visualización",
+    "Jupyter Book"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ciberseguridad.antonychanes.com",
+      "relation": "isSourceOf"
+    }
+  ]
+}
