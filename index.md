@@ -58,3 +58,9 @@ Los fallos se enseñan en programas pequeños, hechos para el libro, que corren 
 24. [Arreglar y demostrarlo](capitulos/24-demostrar.md)
 25. [Cuando el blanco es la IA](capitulos/25-ordenes.md)
 26. [Avisar bien, y la ley](capitulos/26-avisar.md)
+
+:::{note} Cómo citar este libro
+Chanes Espigares, A. (2026). *Mirar y ver · Ciberseguridad · cómo piensa un candado* (versión 0.1.0). AC Institut. [https://doi.org/10.5281/zenodo.25641638](https://zenodo.org/records/25641638)
+
+Esa versión está guardada en Zenodo y no cambia. Para recomendar el libro, usa [https://doi.org/10.5281/zenodo.25641637](https://zenodo.org/records/25641637), que lleva siempre a la última.
+:::
